@@ -1,0 +1,103 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "expertise": "Expertise",
+    "experience": "Experience",
+    "contact": "Contact",
+    "location": "Amman, Jordan",
+    "letstalk": "Let's Talk"
+  },
+  "hero": {
+    "badge": "Official Personal Portfolio",
+    "name": "Hatem Alkhatib",
+    "title": "AI Trainer & Digital Marketing Expert",
+    "description": "Helping businesses grow through SEO, AI automation, and modern web technologies.",
+    "viewWork": "View My Work",
+    "letsTalk": "Let's Talk",
+    "scrollHint": "Scroll to explore narrative",
+    "expYears": "15+ Years Exp",
+    "trainees": "400+ Trainees",
+    "countries": "3 Countries",
+    "strategicImpact": "01 // Strategic Impact",
+    "experiencesHeadline": "I build digital experiences.",
+    "experiencesDesc": "I help businesses, entrepreneurs, and organizations leverage Artificial Intelligence, Search Engine Optimization, and modern web development to build scalable digital experiences that drive measurable growth.",
+    "seoGrowthTitle": "SEO & Growth",
+    "seoGrowthDesc": "Data-driven search visibility & traffic conversion",
+    "aiAutoTitle": "AI Automation",
+    "aiAutoDesc": "Prompt engineering & intelligent workflow optimization",
+    "synergyTag": "02 // Synergy & Transformation",
+    "synergyHeadline": "Bridging design and engineering.",
+    "synergyDesc": "Combining technical development with business strategy to create performance-driven digital solutions across Jordan, Saudi Arabia, and the United Arab Emirates."
+  },
+  "services": {
+    "badge": "Capabilities & Solutions // 01",
+    "title": "What I Do.",
+    "subtitle": "Delivering data-driven SEO campaigns, AI automation workflows, and high-performance web solutions across Jordan, KSA, and the UAE.",
+    "inquire": "Inquire",
+    "s1Title": "SEO Consulting",
+    "s1Category": "Search & Visibility",
+    "s1Desc": "Improve search visibility, rankings, and organic traffic through data-driven SEO strategies and technical optimization.",
+    "s1Metric": "Data-Driven Strategy",
+    "s2Title": "AI Solutions & Automation",
+    "s2Category": "Artificial Intelligence",
+    "s2Desc": "Implement AI-powered workflows, automation systems, and custom prompt engineering for modern enterprise productivity.",
+    "s2Metric": "Workflow Efficiency",
+    "s3Title": "Modern Web Development",
+    "s3Category": "Development & Engineering",
+    "s3Desc": "Build fast, responsive, scalable websites and applications using React, Next.js, WordPress, and best engineering practices.",
+    "s3Metric": "High Performance",
+    "s4Title": "Digital Marketing Strategy",
+    "s4Category": "Growth & Performance",
+    "s4Desc": "Create performance-focused marketing strategies that increase traffic, generate qualified leads, and maximize conversions.",
+    "s4Metric": "Conversion Focused",
+    "s5Title": "Professional Training & Workshops",
+    "s5Category": "Education & Empowerment",
+    "s5Desc": "Deliver hands-on training programs and corporate workshops in Artificial Intelligence, Digital Marketing, and Web Technologies.",
+    "s5Metric": "400+ Trainees",
+    "s6Title": "Business Growth Consulting",
+    "s6Category": "Digital Transformation",
+    "s6Desc": "Help businesses leverage technology, automation, and digital channels to improve operational efficiency and customer acquisition.",
+    "s6Metric": "Regional Experience"
+  },
+  "about": {
+    "badge": "About Me // 02",
+    "name": "Hatem Alkhatib",
+    "p1": "I'm Hatem Alkhatib, a Digital Marketing Expert, AI Trainer, and Web Developer with more than 15 years of experience helping businesses grow through technology.",
+    "p2": "Based in Amman, Jordan, I've worked with companies across Jordan, Saudi Arabia, and the United Arab Emirates, delivering successful digital marketing strategies, SEO campaigns, AI-powered solutions, and modern websites that generate real business results.",
+    "p3": "My expertise combines technical development with business strategy, allowing me to create solutions that are both innovative and performance-driven.",
+    "missionBadge": "My Mission",
+    "missionTitle": "Empowering Digital Transformation.",
+    "missionP1": "To make technology easier to use and empower businesses and individuals through Artificial Intelligence, automation, and digital transformation.",
+    "missionP2": "I believe technology should be accessible, practical, and impactful. My goal is to help businesses and professionals embrace Artificial Intelligence, digital marketing, and modern development to unlock sustainable growth and create meaningful digital experiences.",
+    "missionFooter": "Innovate • Automate • Scale"
+  },
+  "impact": {
+    "badge": "Impact // By The Numbers",
+    "m1Value": "15+",
+    "m1Label": "Years of Experience",
+    "m2Value": "400+",
+    "m2Label": "Students Trained",
+    "m3Value": "3",
+    "m3Label": "Countries Served (Jordan, KSA, UAE)",
+    "m4Value": "100+",
+    "m4Label": "Digital Projects Delivered"
+  },
+  "expertise": {
+    "badge": "Areas of Expertise // 03",
+    "title": "Core Competencies."
+  },
+  "experience": {
+    "title": "Professional Experience & Highlights"
+  },
+  "contact": {
+    "badge": "Initiate Connection // 04",
+    "headline": "Let's Build Something Amazing.",
+    "subtext": "Whether you're looking to improve your digital presence, integrate AI into your business, or build a modern web platform, I'd love to hear from you.",
+    "directContact": "Get In Touch",
+    "copy": "Copy Email",
+    "copied": "Copied!",
+    "basedIn": "Based in Amman, Jordan",
+    "copyright": "© 2026 Hatem Alkhatib. All Rights Reserved."
+  }
+}
