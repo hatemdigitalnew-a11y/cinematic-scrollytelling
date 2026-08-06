@@ -16,30 +16,29 @@ const cairo = Cairo({
 });
 
 export const metadata: Metadata = {
-  title: 'Hatem Alkhatib | AI Trainer, Digital Marketing Expert & Web Developer',
+  title: 'Hatem Al-Khatib | Technology & Artificial Intelligence Director',
   description:
-    'Official portfolio of Hatem Alkhatib, AI Trainer, Digital Marketing Expert, SEO Consultant, and Web Developer helping businesses grow through AI, automation, and modern web technologies.',
+    'Official executive website of Hatem Al-Khatib, Technology & Artificial Intelligence Director with 18+ years of experience shaping enterprise technology strategy, AI adoption, digital transformation, and business innovation.',
   keywords: [
-    'Hatem Alkhatib',
-    'AI Trainer',
-    'Digital Marketing Expert',
-    'SEO Consultant',
-    'Web Developer',
-    'React Developer',
-    'WordPress Expert',
-    'AI Automation',
+    'Hatem Al-Khatib',
+    'Technology Director',
+    'Artificial Intelligence Director',
+    'Enterprise Technology Leader',
+    'Digital Transformation Director',
+    'AI Executive Advisor',
+    'Software Engineering Leadership',
+    'Enterprise Architecture',
     'Jordan',
+    'Saudi Arabia',
+    'UAE',
     'Amman',
     'Digital Transformation',
-    'Next.js',
-    'SEO',
-    'Artificial Intelligence',
   ],
-  authors: [{ name: 'Hatem Alkhatib' }],
+  authors: [{ name: 'Hatem Al-Khatib' }],
   openGraph: {
-    title: 'Hatem Alkhatib | AI Trainer, Digital Marketing Expert & Web Developer',
+    title: 'Hatem Al-Khatib | Technology & Artificial Intelligence Director',
     description:
-      'Helping businesses grow through SEO, AI automation, and modern web technologies.',
+      'Executive technology leader shaping enterprise technology strategy, AI adoption, digital transformation, and business innovation.',
     type: 'website',
   },
 };

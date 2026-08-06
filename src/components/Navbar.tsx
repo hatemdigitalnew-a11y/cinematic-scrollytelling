@@ -39,10 +39,10 @@ export const Navbar: React.FC = () => {
           </div>
           <div className="flex flex-col">
             <span className="text-xs font-semibold tracking-wider text-white">
-              {locale === 'ar' ? 'حاتم الخطيب' : 'HATEM ALKHATIB'}
+              {locale === 'ar' ? 'حاتم الخطيب' : 'HATEM AL-KHATIB'}
             </span>
             <span className="text-[10px] font-mono text-zinc-400">
-              {locale === 'ar' ? 'مدرب ذكاء اصطناعي ومطور' : 'AI TRAINER & DEV'}
+              {locale === 'ar' ? 'مدير التكنولوجيا والذكاء الاصطناعي' : 'TECHNOLOGY & AI DIRECTOR'}
             </span>
           </div>
         </a>

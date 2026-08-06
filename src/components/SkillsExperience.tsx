@@ -2,89 +2,102 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Cpu, Terminal, Search, Code, Globe, UserCheck, Award, Target, Rocket } from 'lucide-react';
+import { Cpu, Terminal, Search, Code, Globe, UserCheck, Award, Target, Rocket, Briefcase } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 
-const SKILL_CATEGORIES = [
-  {
-    title: 'SEO & Growth Strategy',
-    icon: Search,
-    items: [
-      'SEO & Search Engine Optimization',
-      'Technical SEO & Site Audits',
-      'Content Strategy & Growth Marketing',
-      'Google Analytics & Data Analytics',
-      'Conversion Optimization (CRO)',
-    ],
-  },
-  {
-    title: 'Artificial Intelligence & Automation',
-    icon: Cpu,
-    items: [
-      'Artificial Intelligence Solutions',
-      'AI Automation Workflows',
-      'Prompt Engineering & LLM Systems',
-      'Business Productivity Automation',
-      'Corporate AI Integration',
-    ],
-  },
-  {
-    title: 'Web Engineering & Platforms',
-    icon: Code,
-    items: [
-      'React & Next.js Development',
-      'WordPress Development & Customization',
-      'TypeScript, JavaScript, HTML & CSS',
-      'Performance Optimization & Core Web Vitals',
-      'Scalable Web Architecture',
-    ],
-  },
-  {
-    title: 'Training & Consulting',
-    icon: Globe,
-    items: [
-      'Online Training & Course Development',
-      'Hands-on AI Workshops (400+ Trainees)',
-      'Digital Marketing Masterclasses',
-      'Business Consulting & Strategy',
-      'Regional Digital Transformation',
-    ],
-  },
-];
-
-const HIGHLIGHTS = [
-  {
-    period: '15+ YEARS EXPERIENCE',
-    role: 'Digital Marketing, SEO & Web Development',
-    company: 'Amman, Jordan (Regional Scope)',
-    description:
-      'Over 15 years architecting data-driven digital strategies, technical SEO overhauls, custom web platforms, and growth campaigns for enterprise clients and startups.',
-  },
-  {
-    period: 'REGIONAL FOOTPRINT',
-    role: 'Regional Digital Transformation',
-    company: 'Jordan • Saudi Arabia • United Arab Emirates',
-    description:
-      'Successfully delivered high-impact digital marketing strategies, AI integration workflows, and modern web platforms across top regional business hubs in Jordan, KSA, and the UAE.',
-  },
-  {
-    period: '400+ TRAINEES',
-    role: 'AI & Web Development Trainer',
-    company: 'Professional Training & Masterclasses',
-    description:
-      'Empowered over 400 professionals, students, and corporate teams with practical skills in Artificial Intelligence, Prompt Engineering, Digital Marketing, and Web Technologies.',
-  },
-  {
-    period: 'BUSINESS GROWTH',
-    role: 'Performance & Growth Consulting',
-    company: 'Measurable ROI & Digital Platforms',
-    description:
-      'Built and optimized high-performing websites and marketing ecosystems that generate measurable organic traffic growth, qualified leads, and sustainable long-term revenue.',
-  },
-];
-
 export const SkillsExperience: React.FC = () => {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
+  const isAr = locale === 'ar';
+
+  const SKILL_CATEGORIES = [
+    {
+      title: isAr ? 'الذكاء الاصطناعي والتحول الرقمي' : 'Artificial Intelligence & Digital Transformation',
+      icon: Cpu,
+      items: isAr
+        ? ['استراتيجية الذكاء الاصطناعي', 'الذكاء الاصطناعي التوليدي', 'الوكلاء الأذكياء (AI Agents)', 'هندسة الأوامر (Prompt Engineering)', 'أتمتة العمليات', 'التحول الرقمي المؤسسي', 'الابتكار والتقنيات الناشئة']
+        : ['AI Strategy', 'Generative AI', 'AI Agents', 'Prompt Engineering', 'AI Automation', 'Digital Transformation', 'Enterprise Innovation', 'Emerging Technologies'],
+    },
+    {
+      title: isAr ? 'القيادة التنفيذية والاستشارات' : 'Executive Leadership & Advisory',
+      icon: Briefcase,
+      items: isAr
+        ? ['استراتيجية التكنولوجيا', 'قيادة الذكاء الاصطناعي', 'الاستشارات التنفيذية', 'ابتكار الأعمال', 'القيادة المؤسسية', 'الشراكات الاستراتيجية', 'إدارة التغيير']
+        : ['Technology Strategy', 'AI Leadership', 'Digital Transformation', 'Executive Advisory', 'Business Innovation', 'Organizational Leadership', 'Strategic Partnerships', 'Change Leadership'],
+    },
+    {
+      title: isAr ? 'الهندسة المعمارية والبرمجيات' : 'Software & Enterprise Architecture',
+      icon: Code,
+      items: isAr
+        ? ['الهندسة المعمارية للمعلوماتية', 'تطوير البرمجيات المتكاملة', 'الحوسبة السحابية', 'هندسة الحلول البرمجية', 'React & Next.js', 'Node.js & Python', 'الربط البرمجي (API Integration)']
+        : ['Enterprise Architecture', 'Full Stack Development', 'Cloud Computing', 'Solution Architecture', 'React & Next.js', 'Node.js & Python', 'API Integration', 'Enterprise Platforms'],
+    },
+    {
+      title: isAr ? 'نمو الأعمال والتجارة الرقمية' : 'Business Growth & Digital Strategy',
+      icon: Search,
+      items: isAr
+        ? ['استراتيجيات النمو', 'قيادة التسويق الرقمي', 'السيو والنمو العضوي', 'التسويق الموجه بالأداء', 'توسيع الإيرادات', 'تحول التجارة الإلكترونية', 'جذب واستقطاب العملاء']
+        : ['Growth Strategy', 'Digital Marketing Leadership', 'SEO & Organic Growth', 'Performance Marketing', 'Revenue Growth', 'Digital Commerce', 'Brand Strategy', 'Customer Acquisition'],
+    },
+  ];
+
+  const HIGHLIGHTS = [
+    {
+      period: isAr ? 'نوفمبر 2025 – الحالي' : 'NOV 2025 – PRESENT',
+      role: isAr ? 'مدير التكنولوجيا والذكاء الاصطناعي' : 'Technology & Artificial Intelligence Director',
+      company: isAr ? 'أثينتكس | الأردن' : 'Authentecs | Jordan',
+      description: isAr
+        ? 'قيادة استراتيجية التكنولوجيا والذكاء الاصطناعي والتحول الرقمي في الشركة. إدارة الفرق الهندسية لبناء منصات ذكية باستخدام React و Next.js و Node.js و Python، وتصميم أطر تحول وتدريب أكثر من 1,000 متخصص في القطاعات المصرفية والحكومية.'
+        : 'Lead the company\'s Technology, Artificial Intelligence, and Digital Transformation strategy. Direct cross-functional engineering teams delivering scalable AI platforms using React, Next.js, Node.js, and Python while leading AI transformation programs for 1,000+ professionals across banking, government, and enterprise sectors.',
+    },
+    {
+      period: '2023 – 2025',
+      role: isAr ? 'مدير تطوير الأعمال' : 'Business Development Manager',
+      company: isAr ? 'بوش | الأردن' : 'Bosch | Jordan',
+      description: isAr
+        ? 'قيادة تطوير الأعمال الموجهة بالتكنولوجيا وتحقيق النمو الاستراتيجي عبر الذكاء الاصطناعي والتحول الرقمي والحلول المؤسسية لبناء شراكات طويلة الأمد مع الإدارات العليا.'
+        : 'Led technology-focused business development, driving strategic growth through AI, digital transformation, and enterprise solutions. Built long-term C-suite partnerships by aligning technology strategy with client business objectives.',
+    },
+    {
+      period: '2018 – 2023',
+      role: isAr ? 'مدير التسويق الرقمي والتجارة الإلكترونية' : 'Digital Marketing & E-Commerce Director',
+      company: isAr ? 'ليدرز سنتر | الأردن' : 'Leaders Center | Jordan',
+      description: isAr
+        ? 'زيادة الإيرادات الإلكترونية السنوية من 0 إلى أكثر من مليون دينار أردني من خلال التحول الرقمي والتجارة الإلكترونية وإدارة استراتيجيات السيو والتسويق الرقمي.'
+        : 'Scaled annual online revenue from 0 to over 1M+ JOD through digital growth and eCommerce transformation. Led SEO, digital marketing, website strategy, and eCommerce architecture for one of Jordan\'s leading retail platforms.',
+    },
+    {
+      period: '2018 – 2024',
+      role: isAr ? 'رئيس قسم التعلم والتطوير (التكنولوجيا والذكاء الاصطناعي)' : 'Head of Learning & Development (Technology & AI)',
+      company: isAr ? 'مؤسسة دوت | الأردن' : 'Digital Opportunity Trust (DOT) | Jordan',
+      description: isAr
+        ? 'إدارة برامج تطوير الكوادر على نطاق واسع في مجالات الذكاء الاصطناعي وهندسة البرمجيات، وتدريب أكثر من 4,000 متخصص في القطاعات الحكومية والمصرفية والجامعية.'
+        : 'Led large-scale workforce development programs in AI, Software Engineering, and Digital Transformation. Trained 4,000+ professionals across government, banking, universities, NGOs, and the private sector.',
+    },
+    {
+      period: '2016 – 2023',
+      role: isAr ? 'المؤسس' : 'Founder',
+      company: isAr ? 'منصة توظيف جو | الأردن' : 'Tawzeefjo | Jordan',
+      description: isAr
+        ? 'تأسيس وتطوير إحدى أبرز منصات التوظيف في الأردن باستقطاب أكثر من مليون زائر سنوياً عبر النمو الموجه بالسيو والابتكار التكنولوجي.'
+        : 'Founded and scaled one of Jordan\'s premier recruitment platforms, attracting over 1M+ annual visitors through SEO-driven growth, innovative recruitment technology, and strategic ecosystem partnerships.',
+    },
+    {
+      period: '2012 – 2016',
+      role: isAr ? 'مطور ويب وأخصائي تسويق رقمي' : 'Web Developer & Digital Marketing Specialist',
+      company: isAr ? 'شركة الخدمات السعودية | السعودية' : 'SAUDI SERVICES CO LTD | Saudi Arabia',
+      description: isAr
+        ? 'إدارة العمليات الرقمية والاستراتيجيات التسويقية والهوية الرقمية في المملكة العربية السعودية ومحاذاة المبادرات الرقمية مع أهداف النمو.'
+        : 'Led end-to-end social media strategy, content operations, and digital brand positioning across Saudi Arabia, partnering with cross-functional teams to align marketing with business growth objectives.',
+    },
+    {
+      period: '2008 – 2012',
+      role: isAr ? 'أخصائي سيو وتسويق رقمي ومصمم ويب' : 'SEO & Digital Marketing Specialist | Web Designer',
+      company: isAr ? 'نيوز جروب إنترناشيونال | دبي، الإمارات' : 'News Group International | Dubai, UAE',
+      description: isAr
+        ? 'إدارة تحسين محركات البحث واستراتيجيات التسويق الرقمي وتطوير المواقع في دبي بالإمارات لتعزيز الظهور الرقمي واكتساب العملاء.'
+        : 'Led SEO, website optimization, and digital marketing initiatives in Dubai, UAE, delivering high-performance websites and data-driven campaigns that supported business growth.',
+    },
+  ];
 
   const METRICS = [
     { value: t('impact.m1Value'), label: t('impact.m1Label') },
@@ -242,7 +255,7 @@ export const SkillsExperience: React.FC = () => {
           <div className="space-y-8">
             {HIGHLIGHTS.map((exp, index) => (
               <motion.div
-                key={exp.role}
+                key={exp.role + index}
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}

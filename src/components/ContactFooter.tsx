@@ -7,8 +7,9 @@ import { useLanguage } from '@/context/LanguageContext';
 
 export const ContactFooter: React.FC = () => {
   const [copied, setCopied] = useState(false);
-  const { t } = useLanguage();
-  const email = 'info@hatemalkhatib.com';
+  const { t, locale } = useLanguage();
+  const isAr = locale === 'ar';
+  const email = 'hatemsalah23@hotmail.com';
 
   const handleCopy = () => {
     navigator.clipboard.writeText(email);
@@ -68,9 +69,13 @@ export const ContactFooter: React.FC = () => {
         {/* Links & Subfooter */}
         <div className="pt-12 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex flex-col sm:flex-row items-center gap-4 text-xs text-zinc-400 font-mono">
-            <span className="text-white font-semibold">Hatem Alkhatib</span>
+            <span className="text-white font-semibold">
+              {isAr ? 'حاتم الخطيب' : 'Hatem Al-Khatib'}
+            </span>
             <span className="hidden sm:inline">•</span>
-            <span>AI Trainer • Digital Marketing Expert • Web Developer</span>
+            <span>
+              {isAr ? 'مدير التكنولوجيا والذكاء الاصطناعي' : 'Technology & Artificial Intelligence Director'}
+            </span>
             <span className="hidden sm:inline">•</span>
             <span className="flex items-center gap-1 text-zinc-400">
               <MapPin className="w-3.5 h-3.5 text-blue-400" />
