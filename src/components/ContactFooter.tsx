@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Copy, Check, Mail, MapPin, Globe } from 'lucide-react';
+import { Copy, Check, Mail, MapPin, Globe, Phone, MessageCircle, Linkedin, Palette } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 
 export const ContactFooter: React.FC = () => {
@@ -39,11 +39,13 @@ export const ContactFooter: React.FC = () => {
             </p>
           </div>
 
-          {/* Interactive Email Action */}
-          <div className="glass-panel rounded-3xl p-8 border border-white/10 flex flex-col gap-4 max-w-md w-full">
+          {/* Interactive Executive Contact Actions */}
+          <div className="glass-panel rounded-3xl p-8 border border-white/10 flex flex-col gap-4 max-w-lg w-full">
             <span className="text-xs font-mono text-zinc-400 uppercase tracking-wider">
               {t('contact.directContact')}
             </span>
+
+            {/* Email Card Row */}
             <div className="flex items-center justify-between p-4 rounded-2xl bg-white/[0.04] border border-white/[0.08]">
               <span className="font-mono text-sm text-zinc-200 truncate">{email}</span>
               <button
@@ -62,6 +64,51 @@ export const ContactFooter: React.FC = () => {
                   </>
                 )}
               </button>
+            </div>
+
+            {/* Executive Action Buttons Row: Phone, WhatsApp, LinkedIn, Behance */}
+            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 pt-1">
+              {/* Phone */}
+              <a
+                href="tel:+962780664924"
+                className="flex items-center justify-center gap-2 p-3 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] text-xs font-mono text-zinc-300 hover:text-white transition-all group"
+              >
+                <Phone className="w-3.5 h-3.5 text-blue-400 group-hover:scale-110 transition-transform shrink-0" />
+                <span className="truncate">+962 780 664 924</span>
+              </a>
+
+              {/* WhatsApp */}
+              <a
+                href="https://wa.me/962780664924"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 p-3 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] text-xs font-mono text-zinc-300 hover:text-white transition-all group"
+              >
+                <MessageCircle className="w-3.5 h-3.5 text-emerald-400 group-hover:scale-110 transition-transform shrink-0" />
+                <span>WhatsApp</span>
+              </a>
+
+              {/* LinkedIn */}
+              <a
+                href="https://www.linkedin.com/in/hatem-ai/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 p-3 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] text-xs font-mono text-zinc-300 hover:text-white transition-all group"
+              >
+                <Linkedin className="w-3.5 h-3.5 text-blue-400 group-hover:scale-110 transition-transform shrink-0" />
+                <span>LinkedIn</span>
+              </a>
+
+              {/* Behance */}
+              <a
+                href="https://www.behance.net/hatemsalah"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 p-3 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] text-xs font-mono text-zinc-300 hover:text-white transition-all group"
+              >
+                <Palette className="w-3.5 h-3.5 text-purple-400 group-hover:scale-110 transition-transform shrink-0" />
+                <span>Behance</span>
+              </a>
             </div>
           </div>
         </div>
