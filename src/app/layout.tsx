@@ -47,6 +47,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: 'R5Y__-LXF5PFrfP7BN24YHbULKTy69wWkUzOmqrjlrA',
+  },
   openGraph: {
     title: 'Hatem Khatib | AI Expert & Technology Director in Jordan',
     description:
