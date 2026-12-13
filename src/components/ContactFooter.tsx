@@ -109,13 +109,24 @@ export const ContactFooter: React.FC = () => {
                 <Palette className="w-3.5 h-3.5 text-purple-400 group-hover:scale-110 transition-transform shrink-0" />
                 <span>Behance</span>
               </a>
+
+              {/* Hatem Academy */}
+              <a
+                href="https://hatemacademy.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="col-span-2 lg:col-span-4 flex items-center justify-center gap-2 p-3 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] text-xs font-mono text-zinc-300 hover:text-white transition-all group"
+              >
+                <Globe className="w-3.5 h-3.5 text-blue-400 group-hover:scale-110 transition-transform shrink-0" />
+                <span>{t('contact.hatemAcademy')}</span>
+              </a>
             </div>
           </div>
         </div>
 
         {/* Links & Subfooter */}
         <div className="pt-12 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div className="flex flex-col sm:flex-row items-center gap-4 text-xs text-zinc-400 font-mono">
+          <div className="flex flex-col sm:flex-row flex-wrap items-center gap-4 text-xs text-zinc-400 font-mono">
             <span className="text-white font-semibold">
               {isAr ? 'حاتم الخطيب' : 'Hatem Al-Khatib'}
             </span>
@@ -128,6 +139,16 @@ export const ContactFooter: React.FC = () => {
               <MapPin className="w-3.5 h-3.5 text-blue-400" />
               <span>{t('contact.basedIn')}</span>
             </span>
+            <span className="hidden sm:inline">•</span>
+            <a
+              href="https://hatemacademy.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 text-zinc-400 hover:text-white transition-colors"
+            >
+              <Globe className="w-3.5 h-3.5 text-blue-400 shrink-0" />
+              <span>{t('contact.hatemAcademy')}</span>
+            </a>
           </div>
 
           <p className="text-xs font-mono text-zinc-500">
