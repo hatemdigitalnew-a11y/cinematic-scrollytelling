@@ -10,7 +10,7 @@
   },
   "hero": {
     "badge": "Executive Personal Website",
-    "name": "Hatem Al-Khatib",
+    "name": "Hatem Khatib",
     "title": "Technology & Artificial Intelligence Director",
     "description": "Executive technology leader with 18+ years of experience shaping enterprise technology strategy, artificial intelligence adoption, digital transformation, and business innovation.",
     "viewWork": "Executive Capabilities",
@@ -89,6 +89,18 @@
   },
   "experience": {
     "title": "Leadership & Executive Career"
+  },
+  "academy": {
+    "badge": "Education & AI Impact",
+    "title": "Founder of Hatem Academy",
+    "description": "Hatem Khatib is the founder of Hatem Academy, an Arabic educational platform dedicated to practical artificial intelligence education, digital innovation, automation, and AI-powered business solutions.",
+    "primaryCta": "Explore Hatem Academy",
+    "secondaryCta": "Training Activities & Workshops",
+    "efeTitle": "EFE Training Program",
+    "efeNote": "Metrics specific to the EFE Training Program",
+    "efeCourses": "12 Training Courses",
+    "efeParticipants": "Approximately 800 Participants",
+    "efeDuration": "6 Months"
   },
   "contact": {
     "badge": "Initiate Connection // 04",
