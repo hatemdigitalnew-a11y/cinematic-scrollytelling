@@ -16,11 +16,19 @@ const cairo = Cairo({
 });
 
 export const metadata: Metadata = {
-  title: 'Hatem Al-Khatib | Technology & Artificial Intelligence Director',
+  metadataBase: new URL('https://www.hatemai.com'),
+  title: 'Hatem Khatib | AI Expert & Technology Director in Jordan',
   description:
-    'Official executive website of Hatem Al-Khatib, Technology & Artificial Intelligence Director with 18+ years of experience shaping enterprise technology strategy, AI adoption, digital transformation, and business innovation.',
+    'Hatem Khatib (Hatem Al-Khatib) is a Technology Director, Artificial Intelligence Expert, AI Trainer, Consultant and Founder of Hatem Academy, based in Amman, Jordan.',
+  alternates: {
+    canonical: 'https://www.hatemai.com/',
+  },
   keywords: [
+    'Hatem Khatib',
     'Hatem Al-Khatib',
+    'Hatem Academy',
+    'AI Expert in Jordan',
+    'AI Trainer',
     'Technology Director',
     'Artificial Intelligence Director',
     'Enterprise Technology Leader',
@@ -34,12 +42,33 @@ export const metadata: Metadata = {
     'Amman',
     'Digital Transformation',
   ],
-  authors: [{ name: 'Hatem Al-Khatib' }],
+  authors: [{ name: 'Hatem Khatib', url: 'https://www.hatemai.com/' }],
+  robots: {
+    index: true,
+    follow: true,
+  },
   openGraph: {
-    title: 'Hatem Al-Khatib | Technology & Artificial Intelligence Director',
+    title: 'Hatem Khatib | AI Expert & Technology Director in Jordan',
     description:
-      'Executive technology leader shaping enterprise technology strategy, AI adoption, digital transformation, and business innovation.',
+      'Hatem Khatib (Hatem Al-Khatib) is a Technology Director, Artificial Intelligence Expert, AI Trainer, Consultant and Founder of Hatem Academy, based in Amman, Jordan.',
+    url: 'https://www.hatemai.com/',
+    siteName: 'Hatem Khatib',
+    locale: 'en_US',
+    alternateLocale: ['ar_JO'],
     type: 'website',
+    images: [
+      {
+        url: 'https://www.hatemai.com/seq/frame_25_delay-0.067s.webp',
+        alt: 'Hatem Khatib - AI Expert & Technology Director in Jordan',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Hatem Khatib | AI Expert & Technology Director in Jordan',
+    description:
+      'Hatem Khatib (Hatem Al-Khatib) is a Technology Director, Artificial Intelligence Expert, AI Trainer, Consultant and Founder of Hatem Academy, based in Amman, Jordan.',
+    images: ['https://www.hatemai.com/seq/frame_25_delay-0.067s.webp'],
   },
 };
 
@@ -51,6 +80,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${cairo.variable} dark scroll-smooth`}>
       <body className="bg-[#0a0a0c] text-zinc-100 antialiased selection:bg-blue-500/30 selection:text-white overflow-x-hidden min-h-screen">
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html:
+              '<style>.scrolly-preloader{display:none!important;}header[style*="opacity"],main section [style*="opacity"]{opacity:1!important;transform:none!important;}</style>',
+          }}
+        />
         <LanguageProvider>{children}</LanguageProvider>
       </body>
     </html>

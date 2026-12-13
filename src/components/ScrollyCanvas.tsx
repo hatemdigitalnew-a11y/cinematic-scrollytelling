@@ -304,7 +304,7 @@ export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
 
         {/* Preloader Overlay */}
         {isLoading && (
-          <div className="absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#0a0a0c] transition-opacity duration-700">
+          <div className="scrolly-preloader absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#0a0a0c] transition-opacity duration-700">
             <div className="relative flex flex-col items-center gap-6">
               <div className="relative h-20 w-20 flex items-center justify-center">
                 <div className="absolute inset-0 rounded-full border-2 border-blue-500/20 border-t-blue-500 animate-spin" />
@@ -332,8 +332,8 @@ export const ScrollyCanvas: React.FC<ScrollyCanvasProps> = ({
           </div>
         )}
 
-        {/* Content Overlay */}
-        {!isLoading && children}
+        {/* Content Overlay (server-rendered for progressive enhancement and SEO) */}
+        {children}
       </div>
     </div>
   );
